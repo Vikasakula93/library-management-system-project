@@ -61,8 +61,8 @@ cp .env.example .env
 
 ```env
 PORT=5000
-DATABASE_URL=mongodb://127.0.0.1:27017/library_management_system
-JWT_SECRET=replace_with_a_long_random_secret
+DATABASE_URL=your_db_link_here
+JWT_SECRET=secret_key_here
 ```
 
 4. Start the development server:
@@ -224,8 +224,4 @@ This backend can be deployed to Render, Railway, or similar Node.js hosting.
    - `JWT_SECRET`
 5. Deploy and test the live URL with Postman.
 
-## Submission Checklist
 
-- GitHub repository link containing the source code and this README.
-- Published backend URL.
-- Screen recording link explaining the features and code walkthrough.
