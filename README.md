@@ -211,17 +211,8 @@ Validation errors include an `errors` array:
 - Confirm librarian can list members.
 - Confirm librarian cannot borrow books.
 
-## Deployment Notes
+## Deployment
 
-This backend can be deployed to Render, Railway, or similar Node.js hosting.
-
-1. Push the project to GitHub.
-2. Create a new web service on the hosting platform.
-3. Set the start command to `npm start`.
-4. Add the required environment variables:
-   - `PORT`
-   - `DATABASE_URL`
-   - `JWT_SECRET`
-5. Deploy and test the live URL with Postman.
+Project-Link: https://library-management-system-project-9aip.onrender.com/
 
 
